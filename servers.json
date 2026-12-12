@@ -1,0 +1,9 @@
+[
+  {"name": "web-01", "env": "prod", "status": "running", "cpu": 91, "owner": "Ada"},
+  {"name": "web-02", "env": "prod", "status": "running", "cpu": 45, "owner": "Musa"},
+  {"name": "web-03", "env": "prod", "status": "stopped", "cpu": 20, "owner": ""},
+  {"name": "db-01", "env": "prod", "status": "running", "cpu": 60, "owner": "Chidi"},
+  {"name": "db-02", "env": "staging", "status": "stopped", "cpu": 10, "owner": "Fatima"},
+  {"name": "cache-01", "env": "prod", "status": "running", "cpu": 83, "owner": ""},
+  {"name": "api-01", "env": "staging", "status": "running", "cpu": 30, "owner": "Tunde"}
+]
